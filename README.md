@@ -4,7 +4,7 @@ Personal portfolio / resume website for Balaji Gurumurthy, Solution Engineer (AI
 
 **Live site: https://balajiiguru.github.io/**
 
-Single-page static site — `index.html`, `style.css`, `script.js`. No build step.
+Single-page static site — `index.html`, `style.css`, `script.js`, `profile.jpg`. No build step. Content based on Balaji's resume: experience timeline, selected work, capabilities and projects.
 
 ## Publish (GitHub Pages)
 
