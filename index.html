@@ -1,277 +1,52 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Balaji Gurumurthy — Solution Engineer | AI Solutions, Full-Stack &amp; Quality</title>
-<meta name="description" content="Balaji Gurumurthy, Seattle-based Solution Engineer with 16 years at Liberty Mutual, Amazon, Starbucks and TCS. AI agents, RAG, evaluation, full-stack development and quality platforms. Copilot plugin adopted across the organization, including 50+ engineers.">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balaji Gurumurthy | Solution Engineer · AI &amp; Quality Engineering</title>
+<meta name="description" content="Seattle solution engineer with 16+ years in quality architecture, AI evaluation and full-stack delivery at Liberty Mutual, Amazon, Starbucks and TCS.">
 <link rel="icon" href="profile.jpg">
-<link rel="stylesheet" href="style.css">
 <style>
-  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .stats strong { line-height: 1.25; margin-bottom: .3rem; }
-  @media (max-width: 820px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 480px) { .stats { grid-template-columns: 1fr; } }
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <a class="brand" href="#top"><img src="profile.jpg" alt="" width="34" height="34"><span>Balaji Gurumurthy</span></a>
-  <nav aria-label="Sections">
-    <a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#work">Selected Work</a>
-    <a href="#capabilities">Capabilities</a><a href="#contact">Contact</a>
-  </nav>
-  <button id="theme-toggle" aria-label="Toggle dark / light theme">◐</button>
-</header>
-
+:root{--bg:#fafaf6;--ink:#142c30;--sub:#445c60;--teal:#006b61;--rule:#ccd8d4;--paper:#fff;--wash:#e4f2eb;color-scheme:light}
+:root[data-theme=dark]{--bg:#101c20;--ink:#e9f4f2;--sub:#b2c8c7;--teal:#7ce3c3;--rule:#34484c;--paper:#17282d;--wash:#1a3634;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.57 system-ui,sans-serif}main,header,footer{width:min(1070px,90%);margin:auto}a{color:var(--teal);font-weight:650;text-underline-offset:4px}a:hover{text-decoration:underline}header,nav,.links,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}header,footer{justify-content:space-between;padding:21px 0}header{border-bottom:1px solid var(--rule)}nav a,header>a{color:var(--ink);text-decoration:none}nav,footer,.links{font-size:14px}button{border:1px solid var(--rule);border-radius:50%;width:36px;height:36px;background:var(--paper);color:inherit;cursor:pointer;font-size:19px}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;line-height:1.08}h1{font-size:clamp(2.55rem,6vw,4.9rem)}h2{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:26px}h3{font-size:1.23rem;line-height:1.3;letter-spacing:-.025em}p{color:var(--sub)}.label,time{color:var(--teal);font-size:.79rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}.hero{display:grid;grid-template-columns:1fr 23%;align-items:center;gap:6%;padding:60px 0 44px}.hero img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 7px var(--wash)}.hero .label{margin-bottom:12px}.intro{font-size:1.18rem;max-width:630px;margin:18px 0 23px}.primary{background:var(--teal);color:var(--bg);padding:11px 18px;border-radius:7px;text-decoration:none}.metrics,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.metrics{background:var(--wash);border-radius:15px;padding:24px 30px}.metrics p{font-size:.94rem}.metrics strong{display:block;font:normal 2.35rem Georgia,serif;color:var(--teal)}section{padding:46px 0;scroll-margin-top:10px}section+section,footer{border-top:1px solid var(--rule)}.cards article{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:23px}.cards h3{margin:10px 0}.cards p:not(.label){font-size:.96rem}.demo{margin-top:18px;display:grid;grid-template-columns:1fr 2fr;gap:25px;padding:26px;background:var(--wash);border-radius:14px}.demo h3{margin-top:6px}.demo .links{margin-top:14px}.job{display:grid;grid-template-columns:1fr 2fr;gap:25px;padding:20px 0}.job+.job{border-top:1px solid var(--rule)}time{display:block;margin-top:6px;letter-spacing:.025em;font-size:.76rem}.job b{display:block;margin-bottom:5px;color:var(--ink)}.job:last-child{padding-bottom:0}.detail{font-size:.94rem;margin-top:12px}.skip{position:absolute;top:-90px}.skip:focus{top:0;background:var(--paper)}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.hero{padding:40px 0}.hero img{max-width:170px}.metrics{padding:20px}.job,.demo{grid-template-columns:1fr;gap:10px}.links,nav{gap:15px}}
+@media(max-width:600px){header{gap:12px;padding:15px 0}nav{order:3;width:100%;justify-content:space-between;gap:6px;font-size:13px}.hero{display:flex;flex-direction:column-reverse;align-items:start;gap:22px;padding:28px 0}.hero img{width:88px}.intro{font-size:1.04rem}.label{font-size:.72rem}.metrics{grid-template-columns:1fr;gap:12px}.metrics p{display:flex;align-items:center;gap:12px}.metrics strong{font-size:1.75rem;min-width:65px}section{padding:32px 0}.demo,.cards article{padding:19px}.links{gap:14px}.primary{padding:10px 12px}footer{gap:10px}}
+@media print{header,.hero img,button,.skip{display:none}.hero,.cards,.metrics,.job,.demo{display:block;padding:5px 0}section,.cards article{padding:7px 0;border:0}body{font-size:10pt}h1{font-size:26pt}h2{font-size:18pt;margin:6px 0}.metrics strong{display:inline;font-size:12pt;margin-right:5px}article{break-inside:avoid}}
+</style></head>
+<body id="top">
+<a class="skip" href="#main">Skip to resume</a>
+<header><a href="#top">Balaji Gurumurthy</a><nav aria-label="Resume"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#capabilities">Skills</a><a href="#contact">Contact</a></nav><button type="button" aria-label="Toggle dark mode" aria-pressed="false" id="theme">◐</button></header>
 <main id="main">
-<!-- HERO -->
-<section class="hero" id="top">
-  <div class="hero-text">
-    <p class="eyebrow">Seattle, WA &nbsp;·&nbsp; Solution Engineer, Software</p>
-    <h1>Full-stack development,<br><span class="accent">AI solutions</span> and quality.</h1>
-    <p class="lede">Software engineer with a quality focus who builds applications, AI agents and pipelines to help teams ship faster. I work like a forward deployed engineer: sit with developers, product owners and business users, find the real problem, build a working solution quickly — and stay until the team is using it.</p>
-    <div class="cta">
-      <a class="btn primary" href="#work">Explore selected work ↓</a>
-      <a class="btn" href="#ai-test-generator">AI Test Generator ↓</a>
-      <a class="btn" href="https://www.linkedin.com/in/balajigurumurthy" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a class="btn" href="https://github.com/Balajiiguru" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-    <ul class="hero-tags" aria-label="Core strengths">
-      <li>AI agents &amp; skills</li><li>RAG</li><li>AI evaluation</li><li>Angular · Node.js</li><li>Playwright</li><li>CI/CD</li>
-    </ul>
-  </div>
-  <figure class="hero-photo">
-    <img src="profile.jpg" alt="Portrait of Balaji Gurumurthy" width="150" height="150">
-    <figcaption><strong>Balaji Gurumurthy</strong><span>Solution Engineer · Seattle</span></figcaption>
-  </figure>
+<div class="hero" id="profile"><div>
+<p class="label">Solution Engineer · Seattle, WA</p>
+<h1>Balaji Gurumurthy</h1>
+<p class="intro">I build AI tools for engineering teams and lead quality strategy for large software platforms. At Liberty Mutual, I work across full-stack development, AI evaluation and test automation.</p>
+<div class="links"><a class="primary" href="#ai-test-generator">Explore my test generator ↓</a><a href="https://www.linkedin.com/in/balajigurumurthy">LinkedIn ↗</a><a href="https://github.com/Balajiiguru">GitHub ↗</a></div>
+</div><img src="profile.jpg" alt="Balaji Gurumurthy"></div>
+<div class="metrics"><p><strong>16+</strong> years in software engineering</p><p><strong>50+</strong> engineers adopted my Copilot plugin</p><p><strong>20+</strong> product guides covered across 11 states</p></div>
+<section id="work"><h2>Selected work</h2>
+<div class="cards">
+<article><p class="label">Developer tools</p><h3>GitHub Copilot plugin</h3><p>I packaged reusable skills for story writing, code review and testing. I evaluated each skill with Waza before release and helped teams adopt the plugin through demos and guides.</p></article>
+<article><p class="label">AI evaluation</p><h3>Insurance test generation</h3><p>I built a RAG pipeline that retrieves and reranks product rules in MongoDB Atlas, then drafts test cases. I used DeepEval, reference cases and reviewer feedback to check the results.</p></article>
+<article><p class="label">Exploratory testing</p><h3>Context QA workspace</h3><p>I brought Jira stories, Figma designs and GitHub changes together in Copilot. Playwright MCP agents explore the application and report findings with browser evidence.</p></article>
+</div>
+<article class="demo" id="ai-test-generator"><div><p class="label">Personal project · Offline demo</p><h3>AI Test Generator</h3></div><div><p>What happens when a checkout story leaves guest eligibility unclear? My TypeScript planner drafts three discount tests and flags the missing rule for review. It uses simulated Jira, Figma, GitHub and Playwright data through MCP-style tools. No credentials or live connections are needed.</p><div class="links"><a href="https://github.com/Balajiiguru/ai-test-generator">View repository ↗</a><a href="https://github.com/Balajiiguru/ai-test-generator/blob/main/src/mcp-planner.ts">Read planner code ↗</a></div></div></article>
 </section>
-
-<section class="stats" aria-label="Career highlights">
-  <div><strong>16+ Years</strong><span>Enterprise engineering across insurance, retail and workforce management</span></div>
-  <div><strong>Quality Architecture</strong><span>End-to-end test strategy for large-scale insurance platform modernization</span></div>
-  <div><strong>AI Innovation</strong><span>AI agents, RAG, evaluations and rapid proofs of concept</span></div>
-  <div><strong>Automation at Scale</strong><span>UI, API, performance and data testing frameworks with CI/CD</span></div>
-  <div><strong>Software Engineering</strong><span>Full-stack development, delivery pipelines and production reliability</span></div>
-  <div><strong>Technical Leadership</strong><span>Cross-team quality practices, mentoring and engineering enablement</span></div>
+<section id="experience"><h2>Experience</h2>
+<article class="job"><div><h3>Liberty Mutual Insurance</h3><time>Apr 2023 – Present</time></div><div><b>Solution Engineer, Software · Sep 2026 – Present<br>Principal Test Engineer · Apr 2023 – Sep 2026</b><p>I defined the test strategy for an insurance platform modernization and built UI, API and performance frameworks. I also delivered Angular and backend features, including launch logic for 20+ states, and mentored teams across locations.</p></div></article>
+<article class="job"><div><h3>Amazon</h3><time>Dec 2021 – Apr 2023</time></div><div><b>Senior Quality Assurance Engineer · Time and Attendance</b><p>I owned test strategy for workforce services used by millions of employees. I built Kotlin and Cypress test frameworks and led the QA team.</p></div></article>
+<article class="job"><div><h3>Starbucks</h3><time>May 2019 – Dec 2021</time></div><div><b>Senior SDET / Test Lead · Workforce Management</b><p>I led testing for labor forecasting and scheduling across US and Canadian stores. I built PySpark checks and alerts for data pipelines in Azure Databricks.</p></div></article>
+<article class="job"><div><h3>Tata Consultancy Services</h3><time>Nov 2010 – Apr 2019</time></div><div><b>QA Engineer → QA Lead → QA Consultant and Coach</b><p>I built reusable automation frameworks and deployment checks, led distributed QA teams and coached engineers on test strategy.</p></div></article>
 </section>
-
-<!-- 01 PROFILE -->
-<section id="profile" class="section">
-  <p class="kicker">01 / Profile</p>
-  <h2>Hands-on across development, AI and quality.</h2>
-  <div class="two-col">
-    <p>Software engineer with <strong>16 years of experience</strong> at Liberty Mutual, Amazon, Starbucks and TCS, with a strong focus on quality. I build full-stack applications (Angular, Node.js, Express, MongoDB), AI solutions (RAG, AI agents) and CI/CD pipelines, and support them in production.</p>
-    <p>I define test strategy for large platforms, build UI, API and performance automation frameworks, and make them self-service through pipelines, test-runner tools and user guides. I mentor engineers and influence teams across geographies on quality and on using AI in daily work.</p>
-  </div>
-  <div class="strengths">
-    <article><h3>Full-stack development</h3><p>Angular UI, backend APIs and MEN-stack (MongoDB, Express, Node.js) apps built end to end.</p></article>
-    <article><h3>AI-first engineering</h3><p>Installable GitHub Copilot plugin with multi-agent skills, RAG, AI evaluation and POCs.</p></article>
-    <article><h3>Forward-deployed delivery</h3><p>Discovery with users, working prototype, production rollout, onboarding and adoption.</p></article>
-    <article><h3>DevOps &amp; production</h3><p>GitHub Actions pipelines, Datadog dashboards, AI-assisted root-cause analysis.</p></article>
-    <article><h3>Quality &amp; leadership</h3><p>Test strategy, automation frameworks, mentoring across geographies.</p></article>
-  </div>
-</section>
-
-<!-- 02 EXPERIENCE -->
-<section id="experience" class="section">
-  <p class="kicker">02 / Experience</p>
-  <h2>Where I have delivered.</h2>
-  <div class="timeline">
-    <article>
-      <div class="when">Apr 2023 — Present<span>Seattle, WA</span></div>
-      <div>
-        <h3>Liberty Mutual Insurance</h3>
-        <p class="role">Solution Engineer, Software · Sep 2026 — Present<br>Principal Test Engineer · Apr 2023 — Sep 2026</p>
-        <p>Develops, tests and supports a new insurance platform agents use for Auto, Home and Umbrella policies — full-stack development, AI enablement and quality.</p>
-        <ul>
-          <li>Angular UI and backend API features: <strong>100+ pull requests merged in seven months across 11 repositories</strong>, including launch logic for 20+ states and security patches.</li>
-          <li>Built and published an installable GitHub Copilot plugin adopted across the organization, including <strong>50+ engineers</strong>.</li>
-          <li>Designed and built a RAG-based AI Test Generator and Context QA agent workspace end to end.</li>
-          <li>GitHub Actions pipelines, Datadog production monitoring, 30-day performance reports, AI-assisted incident root-cause analysis from Splunk and Datadog logs.</li>
-          <li>Defined test strategy for platform modernization; Playwright/TypeScript/BDD UI framework and API automation; JMeter performance testing at scale on Kubernetes.</li>
-          <li>Assessed an enterprise AI search and chatbot (LangGraph agent, MCP search tools, AWS Bedrock AgentCore) and pitched reusing it inside the quoting application, with an architecture diagram for product owners and developers.</li>
-          <li>Autonomous exploratory testing agents drive the application in a real browser through Playwright MCP and report findings with evidence.</li>
-          <li>Copilot adoption and POCs: RAG prototype and TestCraft Chrome extension that generates page objects; coaches developers and testers through demos and user guides.</li>
-          <li>Team tools: one-click canvas that builds and starts 5 applications from selected branches and runs API/UI smoke tests on four environments; regression watch replaying flows on rated quotes and flagging unexpected status changes.</li>
-          <li>Mentors engineers and vendor teams across geographies.</li>
-        </ul>
-      </div>
-    </article>
-    <article>
-      <div class="when">Dec 2021 — Apr 2023<span>Seattle, WA</span></div>
-      <div>
-        <h3>Amazon</h3>
-        <p class="role">Senior Quality Assurance Engineer · Time and Attendance</p>
-        <ul>
-          <li>Owned test strategy for services holding punch, schedule and time-off data for <strong>millions of employees worldwide</strong>.</li>
-          <li>Proposed and built a BDD framework for microservice testing (Kotlin, Cucumber) and the UI framework (Cypress, JavaScript); tested event-driven microservices on AWS.</li>
-          <li>Led and mentored the QA team; domain expert in roadmap and design discussions.</li>
-        </ul>
-      </div>
-    </article>
-    <article>
-      <div class="when">May 2019 — Dec 2021<span>Seattle, WA</span></div>
-      <div>
-        <h3>Starbucks Coffee Company</h3>
-        <p class="role">Senior SDET / Test Lead · Workforce Management</p>
-        <ul>
-          <li>Led testing for Retail Labor Evolution — redesign of labor forecasting and scheduling for stores in the US and Canada.</li>
-          <li>Tested the big-data pipeline (Azure Databricks, Event Hub, Data Lake); PySpark notebooks checking row counts, schema and columns, with alerting jobs when data flow breaks.</li>
-          <li>UI (Selenium, TestNG) and API (Rest Assured) frameworks; Jenkins on Docker-based Selenium Grid; JMeter performance testing.</li>
-          <li>Led and mentored the QA team; coordinated releases with vendor teams, SREs and data scientists.</li>
-        </ul>
-      </div>
-    </article>
-    <article>
-      <div class="when">Nov 2010 — Apr 2019<span>Seattle, WA · Chennai, India</span></div>
-      <div>
-        <h3>Tata Consultancy Services</h3>
-        <p class="role">QA Consultant and Coach, QA Center of Excellence · 2018 — 2019<br>QA Lead and Automation Engineer · 2014 — 2018<br>QA Engineer · 2010 — 2014</p>
-        <ul>
-          <li>Built a Protractor and Cucumber framework published as an npm package and a Docker Selenium Grid with Jenkins and Bamboo pipelines, smoke test on every production deployment; coached agile squads on the test pyramid.</li>
-          <li>Led and mentored a large QA team across onsite and offshore locations; Selenium WebDriver and Java automation; automated comparison of legacy and new service responses.</li>
-          <li>Functional and regression testing with QTP and HP ALM.</li>
-        </ul>
-      </div>
-    </article>
-  </div>
-  <div class="education">
-    <h3>Education &amp; training</h3>
-    <p><strong>Bachelor of Engineering (B.E.), Electronics and Communication</strong> — Sri Sairam Engineering College, Anna University, India</p>
-    <p><strong>Professional training (2026):</strong> Forward Deployed AI Engineer program — full-stack MERN and cloud capstone project with Docker, Kubernetes and AWS EKS</p>
-  </div>
-</section>
-
-<!-- 03 SELECTED WORK -->
-<section id="work" class="section">
-  <p class="kicker">03 / Enterprise Projects</p>
-  <h2>Enterprise projects delivered in production.</h2>
-  <p class="section-lede">AI solutions delivered end to end — discovery, build, rollout, adoption.</p>
-
-  <article class="case">
-    <p class="case-meta">W.01 · AI enablement · Org-wide adoption</p>
-    <h3>GitHub Copilot plugin with evals</h3>
-    <div class="case-grid">
-      <div><h4>Problem</h4><p>Teams used AI inconsistently across story creation, design, review and testing — no shared, trusted way to standardize AI-assisted delivery.</p></div>
-      <div><h4>Solution</h4><p>Built and published an installable Copilot plugin to the internal registry, packaging multi-agent skills for story/epic creation, design documents, code/PR review, knowledge search, merge readiness, checks, test creation and validation.</p></div>
-      <div><h4>My contribution</h4><p>Designed the skills, validated <strong>each skill with Waza evals before release</strong>, and drove adoption through demos and user guides. Adopted across the organization, including <strong>50+ engineers</strong>, to standardize delivery from idea to release.</p></div>
-      <div><h4>Technical delivery</h4><p>GitHub Copilot custom agents, skills and canvases; MCP tools.</p></div>
-    </div>
-    <p><strong>Waza evals</strong> — every agent skill validated before release.</p>
-    <p class="tags">Copilot agents · Agent skills · MCP · Waza evals</p>
-  </article>
-
-  <article class="case">
-    <p class="case-meta">W.02 · RAG · AI evaluation</p>
-    <h3>AI Test Generator</h3>
-    <div class="case-grid">
-      <div><h4>Problem</h4><p>Writing test cases from large product guides is slow and inconsistent across states and product lines.</p></div>
-      <div><h4>Solution</h4><p>RAG pipeline that chunks product guides and test cases, embeds them, retrieves with hybrid search and reranking, and uses GPT models to reason over the context and write test cases — covering <strong>20+ product guides for 11 states</strong>.</p></div>
-      <div><h4>My contribution</h4><p>Designed and built it end to end; checks AI output against golden test data with <strong>DeepEval</strong>, keeps answers grounded in retrieved context, and uses reviewer thumbs up/down feedback to improve later results.</p></div>
-      <div><h4>Technical delivery</h4><p>MongoDB Atlas Vector Search, Express, Node.js, React; embeddings, vector and hybrid search, reranking; LLM APIs and prompt design.</p></div>
-    </div>
-    <p class="tags">RAG · MongoDB Atlas · Node.js · React · DeepEval</p>
-  </article>
-
-  <article class="case">
-    <p class="case-meta">W.03 · Agent workspace · Quality</p>
-    <h3>Context QA — AI agent workspace</h3>
-    <div class="case-grid">
-      <div><h4>Problem</h4><p>Reviewers had to piece together story completeness, PR readiness and deployment state from several tools.</p></div>
-      <div><h4>Solution</h4><p>A GitHub Copilot canvas that checks whether a story is fully implemented, scores pull-request readiness, shows what is deployed where, and writes exploratory test charters from Jira, GitHub and Figma.</p></div>
-      <div><h4>My contribution</h4><p>Created the canvas and set up autonomous exploratory testing agents that drive the application in a real browser through Playwright MCP and report findings with evidence.</p></div>
-      <div><h4>Technical delivery</h4><p>Copilot canvases and skills; MCP (Playwright, Chrome DevTools, Jira, GitHub, Figma); agent evaluation.</p></div>
-    </div>
-    <p class="tags">Copilot canvas · Playwright MCP · Exploratory testing</p>
-  </article>
-
-  <article class="case">
-    <p class="case-meta">W.04 · Full-stack · Production</p>
-    <h3>Production delivery &amp; quality platforms</h3>
-    <div class="case-grid">
-      <div><h4>Problem</h4><p>A modernizing insurance platform needed features shipped fast without losing release confidence.</p></div>
-      <div><h4>Solution</h4><p>Angular UI and backend API development with GitHub Actions CI/CD, Datadog dashboards comparing performance before and after each release, and self-service automation so manual testers run and add tests without the command line.</p></div>
-      <div><h4>My contribution</h4><p><strong>100+ merged PRs across 11 repositories in seven months</strong>; test strategy for the modernization; Playwright/TypeScript/BDD framework; API automation converting recorded HAR traffic into Postman collections run with Newman and Allure; AI agents reading logs and code for faster root cause.</p></div>
-      <div><h4>Technical delivery</h4><p>Angular, TypeScript, Node.js, GitHub Actions, Datadog, Splunk, Playwright, JMeter on Kubernetes.</p></div>
-    </div>
-    <p class="tags">Angular · TypeScript · GitHub Actions · Datadog · Playwright</p>
-  </article>
-
-  <article class="case">
-    <p class="case-meta">W.05 · Forward Deployed AI Engineer capstone · 2026</p>
-    <h3>Full-stack MERN &amp; cloud capstone</h3>
-    <div class="case-grid">
-      <div><h4>Problem</h4><p>Deliver a complete application the forward-deployed way — requirements through release, under war-room time constraints.</p></div>
-      <div><h4>Solution</h4><p>Full-stack MERN application with role-based workflows and status tracking, containerized and deployed to the cloud.</p></div>
-      <div><h4>My contribution</h4><p>End-to-end build: data model, REST APIs, React client, deployment pipeline and release validation.</p></div>
-      <div><h4>Technical delivery</h4><p>MongoDB, Express, React, Node.js; Docker, Kubernetes, AWS EKS.</p></div>
-    </div>
-    <p class="tags">MERN · Docker · Kubernetes · AWS EKS</p>
-  </article>
-</section>
-
-<!-- 04 CAPABILITIES -->
-<section id="capabilities" class="section">
-  <p class="kicker">04 / Capabilities</p>
-  <h2>Where I contribute.</h2>
-  <div class="cap-grid">
-    <article><span>01</span><h3>AI systems</h3><p>RAG (chunking, embeddings, vector and hybrid search, reranking), LLM APIs (OpenAI GPT models), prompt design, GitHub Copilot agents, skills and canvases, MCP.</p></article>
-    <article><span>02</span><h3>AI evaluation</h3><p>DeepEval, golden test data, groundedness checks, reviewer feedback loops — AI output checked against evidence before release.</p></article>
-    <article><span>03</span><h3>Full-stack development</h3><p>TypeScript, JavaScript, Angular, Node.js, Express, React, Java, Kotlin, Python, SQL.</p></article>
-    <article><span>04</span><h3>Quality platforms</h3><p>Test strategy, Playwright, Cypress, Selenium, Appium, Cucumber/BDD, Rest Assured, Postman/Newman, JMeter; self-service frameworks and test-runner tools.</p></article>
-    <article><span>05</span><h3>Cloud &amp; production</h3><p>AWS (EKS), Azure, Docker, Kubernetes, GitHub Actions, Jenkins; MongoDB, Cosmos DB, Azure Databricks, PySpark; Datadog, Splunk, New Relic.</p></article>
-    <article><span>06</span><h3>Adoption &amp; leadership</h3><p>Discovery with users, prototypes, rollout, demos and user guides; mentoring engineers and vendor teams across geographies.</p></article>
-  </div>
-</section>
-
-<!-- 05 HOW I WORK -->
-<section id="how" class="section">
-  <p class="kicker">05 / How I Work</p>
-  <h2>Clarity first. Then delivery.</h2>
-  <ol class="steps">
-    <li><strong>Embed &amp; discover</strong><span>Sit with developers, product owners and business users; find the real problem.</span></li>
-    <li><strong>Prototype</strong><span>Build a working solution quickly, in the team's own stack.</span></li>
-    <li><strong>Evaluate</strong><span>Golden data, DeepEval evaluation and production signals before release.</span></li>
-    <li><strong>Ship</strong><span>CI/CD pipelines, monitoring, release comparison.</span></li>
-    <li><strong>Adoption</strong><span>Demos, user guides and coaching — stay until the team is using it.</span></li>
-  </ol>
-</section>
-
-
-<section id="ai-test-generator" class="section" style="scroll-margin-top: 6rem">
-  <p class="kicker">06 / Personal project</p>
-  <h2>AI Test Generator</h2>
-  <article class="case">
-    <p class="case-meta">Offline prototype · TypeScript · MCP-style tools</p>
-    <h3>What should a test generator do when a requirement is incomplete?</h3>
-    <p>I built a test planner that checks each acceptance criterion against design, code and UI evidence. It uses synthetic Jira stories, Figma controls, GitHub change notes and Playwright accessibility snapshots. Everything runs locally without credentials or live integrations.</p>
-    <div class="case-grid">
-      <div><h4>Three test drafts</h4><p>For a checkout discount, the planner drafts steps to apply a valid code, reject an expired one and restore the original total after removal. Each draft links back to its supporting evidence.</p></div>
-      <div><h4>One open question</h4><p>Can guests use the discount? The story leaves eligibility undefined. The planner flags the gap for review and leaves the test steps blank.</p></div>
-    </div>
-    <div class="cta">
-      <a class="btn primary" href="https://github.com/Balajiiguru/ai-test-generator" target="_blank" rel="noopener">View project on GitHub ↗</a>
-      <a class="btn" href="https://github.com/Balajiiguru/ai-test-generator/blob/main/src/mcp-planner.ts" target="_blank" rel="noopener">Read the planner code ↗</a>
-    </div>
-  </article>
-</section>
-
-<!-- 07 CONTACT -->
-<section id="contact" class="section contact">
-  <p class="kicker">07 / Next Chapter</p>
-  <h2>Forward Deployed Engineer · AI &amp; quality platforms</h2>
-  <p>Open to roles where I can work across customer needs, technical design and delivery — building AI systems teams actually adopt, with evaluation and quality built in from the start.</p>
-  <div class="cta">
-    <a class="btn primary" href="https://www.linkedin.com/in/balajigurumurthy" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
-    <a class="btn" href="https://github.com/Balajiiguru" target="_blank" rel="noopener">GitHub — @Balajiiguru ↗</a>
-  </div>
-  <p class="location">Seattle, WA</p>
-</section>
+<section id="capabilities"><h2>Skills &amp; education</h2>
+<p><strong>AI</strong> · RAG, hybrid search, MCP, Copilot agents, DeepEval, Waza</p>
+<p><strong>Engineering</strong> · TypeScript, Angular, React, Node.js, Python, Java, Kotlin, AWS, Azure</p>
+<p><strong>Quality</strong> · Playwright, Cypress, Selenium, API testing, JMeter, GitHub Actions, Datadog</p>
+<p class="detail"><strong>B.E. in Electronics and Communication</strong> · Sri Sairam Engineering College, Anna University, India<br><strong>Forward Deployed AI Engineer training</strong> · MERN and AWS EKS capstone, 2026</p></section>
 </main>
-
-<footer><p>© <span id="year"></span> Balaji Gurumurthy · Seattle, WA · Hosted on GitHub Pages</p></footer>
-<script src="script.js"></script>
-</body>
-</html>
+<footer id="contact"><strong>Open to forward deployed AI and quality engineering roles</strong><div class="links"><a href="https://www.linkedin.com/in/balajigurumurthy">Connect on LinkedIn ↗</a><a href="https://github.com/Balajiiguru">GitHub ↗</a></div></footer>
+<script>
+const themeButton=document.getElementById('theme');
+function setDark(on){document.documentElement.dataset.theme=on?'dark':'light';themeButton.setAttribute('aria-pressed',String(on))}
+setDark(matchMedia('(prefers-color-scheme: dark)').matches);
+themeButton.onclick=()=>setDark(document.documentElement.dataset.theme!=='dark');
+</script></body></html>
